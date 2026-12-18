@@ -9,5 +9,7 @@ int factorial(int n);
 int _pow_recursion(int x, int y);
 int _sqrt_recursion(int n);
 int binary_sqrt_search(int n, int low, int high);
+int is_prime_number(int n);
+int prime_division(int n, int division);
 
 #endif
